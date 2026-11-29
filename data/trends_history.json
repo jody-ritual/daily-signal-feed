@@ -1,32 +1,5 @@
 [
   {
-    "timestamp": "2026-11-22T02:44:11.258701+00:00",
-    "mentions": {
-      "MRI": 4,
-      "URL": 4,
-      "QUBO": 2,
-      "AI": 2,
-      "Comments URL": 2,
-      "Points": 2,
-      "Comments": 2,
-      "Announce Type": 1,
-      "Abstract": 1,
-      "We": 1,
-      "Cartesian": 1,
-      "Using": 1,
-      "Together AI Discloses Prompt Leak After Dragos Study Together": 1,
-      "Five": 1,
-      "Dragos": 1,
-      "OpenRouter": 1,
-      "Article URL": 1,
-      "Pandex": 1,
-      "Official European Law": 1,
-      "AI Agents": 1,
-      "MCP Article URL": 1,
-      "MCP": 1
-    }
-  },
-  {
     "timestamp": "2026-11-22T12:17:28.409322+00:00",
     "mentions": {
       "URL": 6,
@@ -3618,6 +3591,50 @@
       "Message": 1,
       "Hi": 1,
       "Made": 1
+    }
+  },
+  {
+    "timestamp": "2026-11-29T03:22:51.659816+00:00",
+    "mentions": {
+      "SFO": 3,
+      "US": 2,
+      "USDT": 2,
+      "Coinbase": 2,
+      "ATC": 2,
+      "BART": 2,
+      "TON": 2,
+      "Five US Exchanges Target Dec": 1,
+      "Overnight Trading The": 1,
+      "Clearing": 1,
+      "FT Reports Russian Investor": 1,
+      "Multibillion": 1,
+      "Dollar Tether Stake Vitaly Bezrodnykh": 1,
+      "Tether": 1,
+      "Financial Times": 1,
+      "FT": 1,
+      "US Army Seeks Power Bids": 1,
+      "With Data Centers Optional Developers": 1,
+      "Fort Bragg": 1,
+      "Fort Hood": 1,
+      "Bedrock": 1,
+      "Reported TVL Halves": 1,
+      "DefiLlama Ethereum": 1,
+      "An": 1,
+      "Bitcoin": 1,
+      "TVL": 1,
+      "SKY Erases Its Three": 1,
+      "Hour Rally": 1,
+      "Gate Sky": 1,
+      "Ethena": 1,
+      "Sky": 1,
+      "SKY": 1,
+      "Fluid Restores Swaps": 1,
+      "All Smart Collateral Pools Smart Debt": 1,
+      "Show HN": 1,
+      "SFO Hey": 1,
+      "It": 1,
+      "AirTrain": 1,
+      "HN": 1
     }
   }
 ]
