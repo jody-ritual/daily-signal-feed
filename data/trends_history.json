@@ -1,39 +1,5 @@
 [
   {
-    "timestamp": "2026-11-28T23:18:26.370040+00:00",
-    "mentions": {
-      "WLFI": 3,
-      "It": 3,
-      "HN": 3,
-      "Anthropic": 2,
-      "Claude": 2,
-      "Russian": 2,
-      "Tether": 2,
-      "Show HN": 2,
-      "Venn": 2,
-      "QR": 2,
-      "FT Bezrodnykh": 1,
-      "Kaspersky Lab": 1,
-      "FT": 1,
-      "What Is Self": 1,
-      "Custody": 1,
-      "Hold Your Own Crypto Keys Self": 1,
-      "Here": 1,
-      "World Liberty Says It Lowered WLFI Liquidation Price Onchain": 1,
-      "Dolomite": 1,
-      "The Trump": 1,
-      "Venndetta": 1,
-      "Hi HN": 1,
-      "Please": 1,
-      "Pew": 1,
-      "Gallup": 1,
-      "Pippin": 1,
-      "Message": 1,
-      "Hi": 1,
-      "Made": 1
-    }
-  },
-  {
     "timestamp": "2026-11-29T03:22:51.659816+00:00",
     "mentions": {
       "SFO": 3,
@@ -3851,6 +3817,47 @@
       "An OS": 1,
       "The Actor Model Article URL": 1,
       "OS": 1
+    }
+  },
+  {
+    "timestamp": "2026-12-05T23:47:08.791033+00:00",
+    "mentions": {
+      "URL": 9,
+      "Comments URL": 5,
+      "Points": 5,
+      "Comments": 5,
+      "Anthropic": 4,
+      "OpenAI": 3,
+      "AI": 2,
+      "Binance": 2,
+      "River": 1,
+      "Starknet": 1,
+      "STRK Jumps": 1,
+      "Bitcoin": 1,
+      "Ether Slide The": 1,
+      "Dec": 1,
+      "It": 1,
+      "STRK": 1,
+      "Algorand Extends Rally": 1,
+      "Week": 1,
+      "Bitcoin Sinks ALGO": 1,
+      "Saturday": 1,
+      "Coinbase": 1,
+      "ALGO": 1,
+      "I Know Better Than You": 1,
+      "Evaluating Silent Instruction Overrides": 1,
+      "Models Article URL": 1,
+      "Show HN": 1,
+      "D20 Bench": 1,
+      "Code": 1,
+      "Graded Benchmark": 1,
+      "LLMs": 1,
+      "Game Masters Article URL": 1,
+      "HN": 1,
+      "Attention Transformer Article URL": 1,
+      "Article URL": 1,
+      "Drj97tmuiWF3e9Xya": 1,
+      "Joint": 1
     }
   }
 ]
