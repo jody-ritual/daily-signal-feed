@@ -4087,5 +4087,36 @@
       "Discussion": 1,
       "Link": 1
     }
+  },
+  {
+    "timestamp": "2026-12-12T12:01:35.534678+00:00",
+    "mentions": {
+      "AI": 6,
+      "URL": 2,
+      "RDUI": 2,
+      "UI": 2,
+      "Scaramucci": 1,
+      "Bitcoin": 1,
+      "Report As Bitcoin": 1,
+      "MiniMax Keeps M4 Public": 1,
+      "Opens Limited Tests": 1,
+      "Stronger AI The Chinese AI": 1,
+      "M4": 1,
+      "Its Dec": 1,
+      "China": 1,
+      "LakeFS Outperformed Mountpoint": 1,
+      "Amazon S3": 1,
+      "MLPerf Storage Article URL": 1,
+      "Comments URL": 1,
+      "Points": 1,
+      "Comments": 1,
+      "Astra": 1,
+      "It": 1,
+      "Show HN": 1,
+      "Reaction Diffusion Sandbox": 1,
+      "WebGPU": 1,
+      "Fluid": 1,
+      "HN": 1
+    }
   }
 ]
