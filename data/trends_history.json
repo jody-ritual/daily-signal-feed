@@ -1,44 +1,5 @@
 [
   {
-    "timestamp": "2026-12-19T20:51:05.566198+00:00",
-    "mentions": {
-      "AI": 6,
-      "URL": 4,
-      "FAA": 2,
-      "SMART": 2,
-      "Article URL": 2,
-      "Comments URL": 2,
-      "Points": 2,
-      "Comments": 2,
-      "An": 1,
-      "Federal Aviation Administration": 1,
-      "Is Anthropic": 1,
-      "Anthropic": 1,
-      "We": 1,
-      "Small": 1,
-      "Autofac": 1,
-      "Venture": 1,
-      "High": 1,
-      "8217": 1,
-      "Gala Games": 1,
-      "Fusionist": 1,
-      "Gala": 1,
-      "Ethereum": 1,
-      "Canton Network Activates Post": 1,
-      "Quantum Signing": 1,
-      "Mainnet Validators": 1,
-      "Canton": 1,
-      "Tell HN": 1,
-      "Opus": 1,
-      "OpenAI": 1,
-      "OpenCode": 1,
-      "Recently": 1,
-      "Claude For Science": 1,
-      "HN": 1,
-      "Reject": 1
-    }
-  },
-  {
     "timestamp": "2026-12-20T01:32:24.587739+00:00",
     "mentions": {
       "US": 6,
@@ -3588,6 +3549,28 @@
       "There": 1,
       "Zerotier Data Security Incident Article URL": 1,
       "PEAUZTB Comments URL": 1
+    }
+  },
+  {
+    "timestamp": "2026-12-26T21:20:42.295205+00:00",
+    "mentions": {
+      "AI": 4,
+      "US": 4,
+      "Coinbase": 2,
+      "Christmas Day": 2,
+      "URL": 2,
+      "Study": 1,
+      "While AI": 1,
+      "North Korean": 1,
+      "Binance": 1,
+      "WSJ The": 1,
+      "Tether": 1,
+      "WSJ": 1,
+      "Frontier AI": 1,
+      "Article URL": 1,
+      "Comments URL": 1,
+      "Points": 1,
+      "Comments": 1
     }
   }
 ]
